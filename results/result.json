@@ -1,0 +1,17 @@
+{
+ "name": "nbs_eskf",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "below holding the last fix",
+ "metric": "position RMSE m (lower is better)",
+ "value": 1.7674,
+ "chance": 4.9148,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.0,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 07:10",
+ "notes": "Error-state Kalman filter (Sola 2017): 15 states, own numpy implementation; 21 sequences, 8008 frames, IMU only 310.3 m; fixes are the OXTS position plus 1 m noise, so the reference trajectory and the fixes share one source; 0 s CPU; seed 777"
+}
